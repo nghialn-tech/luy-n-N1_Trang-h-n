@@ -1,0 +1,404 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>N1 2027 – Buổi 1 (T2 21/12/2026)</title><style>
+:root{--ink:#1d2433;--mut:#5b6474;--line:#e3e6ec;--acc:#1f5fbf;--bg:#f7f8fa;--ok:#1b7f3b;--ng:#b3261e;--hl:#fff6d6}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans JP","Hiragino Sans",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 80px}
+header{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:18px}
+header h1{margin:0 0 4px;font-size:22px}.meta{color:var(--mut);font-size:14px}
+.plan{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.plan span{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:13px}
+nav{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5;display:flex;gap:8px;flex-wrap:wrap}
+nav a{font-size:13px;text-decoration:none;color:var(--acc);background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 10px}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:16px 0}
+h2{font-size:19px;margin:0 0 4px}h2 small{font-weight:normal;color:var(--mut);font-size:13px}h3{font-size:16px;margin:22px 0 8px;color:var(--acc)}
+.tag{display:inline-block;font-size:12px;border-radius:4px;padding:1px 8px;margin-right:6px;color:#fff}.t-lt{background:#5b6474}.t-lt2{background:var(--acc)}
+.jp{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",Arial,sans-serif}.big{font-size:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{background:var(--bg);font-size:13px}
+tr.s3 td.st{color:#c27c00}.st{white-space:nowrap;color:#999}.ex{margin-top:4px;color:var(--mut);font-size:13px}.strike{text-decoration:line-through;color:#999}.warn{color:var(--ng);font-size:12px}
+.note{background:var(--hl);border-radius:8px;padding:10px 14px;font-size:14px;margin:10px 0}
+.box{border-left:4px solid var(--acc);background:#f2f6fd;padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0}
+.q{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}.qt{margin-bottom:6px}.opts{display:flex;flex-wrap:wrap;gap:6px 18px}
+.opt{cursor:pointer;padding:3px 8px;border-radius:6px}.opt:hover{background:var(--bg)}.q.ok{border-color:var(--ok);background:#f1faf3}.q.ng{border-color:var(--ng);background:#fdf3f2}
+.fb{font-size:13px;margin-top:4px;font-weight:bold}.q.ok .fb{color:var(--ok)}.q.ng .fb{color:var(--ng)}
+details.sol{margin-top:6px;font-size:14px}details.sol summary{cursor:pointer;color:var(--acc)}
+.bar{display:flex;gap:10px;align-items:center;margin:12px 0;flex-wrap:wrap}button{font:inherit;font-size:14px;border:1px solid var(--acc);background:var(--acc);color:#fff;border-radius:6px;padding:6px 14px;cursor:pointer}button.sec{background:#fff;color:var(--acc)}
+.score{font-weight:bold}.key td:first-child{width:44px}
+@media print{nav,.bar,button{display:none}details{display:block}details>summary{display:none}details:not([open])>*{display:block}section{break-inside:avoid-page}}
+/* ===== Flashcard từ vựng ===== */
+.fc-wrap{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:var(--bg)}
+.fc-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px;font-size:14px}
+.fc-filter{display:flex;flex-wrap:wrap;gap:6px}.fc-filter button{padding:4px 10px;font-size:13px}.fc-filter button.on{background:var(--acc);color:#fff}
+.fc-card{perspective:1200px;height:300px;cursor:pointer;user-select:none;outline:none}
+.fc-inner{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.fc-card.flip .fc-inner{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;display:flex;flex-direction:column;overflow:auto}
+.fc-front{align-items:center;justify-content:center;text-align:center}
+.fc-back{transform:rotateY(180deg);font-size:15px}
+.fc-word{font-size:46px;line-height:1.2}.fc-st{color:#c27c00;margin-top:6px}.fc-hint{position:absolute;bottom:10px;font-size:12px;color:var(--mut)}
+.fc-no{position:absolute;top:10px;left:14px;font-size:12px;color:var(--mut)}
+.fc-card.known .fc-face{border-color:var(--ok);box-shadow:0 0 0 2px #cfead7}
+.fc-read{font-size:22px;color:var(--acc)}.fc-mean{font-size:17px;font-weight:bold;margin:4px 0 8px}.fc-mean .strike{font-weight:normal}
+.fc-exp{color:var(--ink);font-size:14px}
+.fc-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:12px}
+.fc-nav .bk{border-color:var(--ok);background:var(--ok)}.fc-nav .bn{border-color:var(--ng);background:#fff;color:var(--ng)}
+.fc-prog{height:6px;background:var(--line);border-radius:3px;margin-top:10px;overflow:hidden}.fc-prog div{height:100%;background:var(--ok);width:0;transition:width .3s}
+.fc-keys{font-size:12px;color:var(--mut);text-align:center;margin-top:6px}
+details.vtable{margin-top:14px}details.vtable>summary{cursor:pointer;color:var(--acc);font-weight:bold;padding:6px 0}
+@media (max-width:600px){.fc-card{height:340px}.fc-word{font-size:36px}}
+@media print{.fc-wrap{display:none}details.vtable>summary{display:none}}
+</style></head><body><div class="wrap">
+<header><h1>Buổi 1 · Thứ Hai 21/12/2026 · Tuần 1/28</h1>
+<div class="meta">Giai đoạn 1 – Từ vựng + Ngữ pháp + Luyện đề · Còn 195 ngày đến kỳ thi JLPT N1 (CN 04/07/2027)</div>
+<div class="plan"><span>⏱ 10' Học từ – Tettei Bài 1</span><span>⏱ 5' Luyện tập 練習問題 第1回</span><span>⏱ 12' Ngữ pháp TRY mục 1 + やってみよう</span><span>⏱ 3' Ôn câu sai</span></div></header>
+<nav><a href="#tv">1. Từ vựng</a><a href="#tv-lt">1b. Luyện tập từ vựng</a><a href="#np">2. Ngữ pháp</a><a href="#np-lt">2b. やってみよう</a><a href="#bs">3. Bài bổ sung</a><a href="#key">Bảng đáp án</a></nav>
+
+<section id="tv"><span class="tag t-lt">LÝ THUYẾT</span><h2>1. Từ vựng – Tettei N1 Bài 1 <small>(Danh từ Hán 2 chữ – phần 1)</small></h2>
+<div class="note"><b>Cách học hôm nay:</b> Bài 1 có 126 từ – <b>không cần thuộc hết trong 1 buổi</b>. Hôm nay dùng <b>Flashcard</b> bên dưới, lọc <b>★★★ + ★★</b> trước (ưu tiên 60 từ quan trọng nhất trong 80 từ đầu): nhìn mặt trước → tự đọc to cách đọc + nghĩa → lật thẻ kiểm tra → bấm <b>Đã nhớ / Chưa nhớ</b>. Cuối buổi bấm <b>"Ôn thẻ chưa nhớ"</b> để ôn lại. Từ ★ chỉ cần lướt nhận mặt chữ và cách đọc – bài 練習問題 bên dưới chủ yếu hỏi cách đọc. Bảng từ đầy đủ để tra cứu nằm ở cuối phần này.</div>
+<div class="box"><b>Mẹo nhóm đồng âm hay ra đề:</b><br>
+<span class="jp">いぎ</span>: 意義 (ý nghĩa) / 異議 (phản đối) ·
+<span class="jp">じき</span>: 時期 (thời kỳ) / 時機 (thời cơ) / 次期 (kỳ tới) / 磁気 (từ tính) / 磁器 (đồ sứ) ·
+<span class="jp">こじ</span>: 固辞 (từ chối) / 誇示 (phô trương) / 孤児 (trẻ mồ côi) ·
+<span class="jp">しゅし</span>: 趣旨 / 主旨 (ý chính) / 種子 (hạt giống) ·
+<span class="jp">そち・しょち</span>: 措置 (biện pháp chính sách, 措置を講じる) ≠ 処置 (xử lý cụ thể, 応急処置)</div>
+<h3>🃏 Flashcard – học &amp; tự kiểm tra</h3>
+<div class="fc-wrap" id="fc">
+ <div class="fc-top"><div class="fc-filter"><button class="sec on" data-f="all">Tất cả</button><button class="sec" data-f="23">★★★ + ★★</button><button class="sec" data-f="3">Chỉ ★★★</button><button class="sec" data-f="1">Chỉ ★</button></div>
+ <div><span class="fc-pos"></span> · <b class="fc-cnt"></b></div></div>
+ <div class="fc-card" tabindex="0"><div class="fc-inner"><div class="fc-face fc-front"></div><div class="fc-face fc-back"></div></div></div>
+ <div class="fc-nav"><button class="sec fc-prev">◀ Trước</button><button class="bn">✗ Chưa nhớ</button><button class="bk">✓ Đã nhớ</button><button class="sec fc-next">Sau ▶</button></div>
+ <div class="fc-nav"><button class="sec fc-shuf">🔀 Trộn thẻ</button><button class="sec fc-unk">🔁 Ôn thẻ chưa nhớ</button><button class="sec fc-rst">↺ Xóa đánh dấu</button></div>
+ <div class="fc-prog"><div></div></div>
+ <div class="fc-keys">Phím tắt: Space = lật · ← / → = chuyển thẻ · 1 = Đã nhớ · 2 = Chưa nhớ</div>
+</div>
+<details class="vtable"><summary>📋 Bảng từ đầy đủ (tra cứu, in ấn)</summary>
+<h3>A. Từ 1–80 – cần thuộc (ưu tiên ★★★, ★★)</h3>
+<table><tr><th>#</th><th>Từ</th><th>Cách đọc</th><th></th><th>Nghĩa</th><th>Giải thích dễ hiểu &amp; ví dụ</th></tr>
+<tr class="s3"><td>1</td><td class="jp big">維持</td><td class="jp">いじ</td><td class="st">★★★</td><td>duy trì</td><td>Giữ một trạng thái ổn định lâu dài. Hay đi với: 現状を維持する, 健康を維持する, 治安維持.<div class="ex">体重を維持するために毎日歩いている。<br><i>Tôi đi bộ mỗi ngày để giữ cân nặng.</i></div></td></tr>
+<tr class="s3"><td>2</td><td class="jp big">意図</td><td class="jp">いと</td><td class="st">★★★</td><td>ý đồ, mục đích, ý định</td><td>Mục đích có chủ ý phía sau hành động. 意図的に = cố ý. Trung tính, không nhất thiết xấu như &quot;âm mưu&quot;.<div class="ex">この質問の意図がよく分からない。<br><i>Tôi không hiểu rõ ý đồ của câu hỏi này.</i></div></td></tr>
+<tr class="s3"><td>3</td><td class="jp big">寄附</td><td class="jp">きふ</td><td class="st">★★★</td><td>tặng cho, quyên góp</td><td>Quyên góp tiền/đồ cho tổ chức, cộng đồng. Còn viết 寄付. 寄附金 = tiền quyên góp.<div class="ex">被災地に寄附をした。<br><i>Tôi đã quyên góp cho vùng bị thiên tai.</i></div></td></tr>
+<tr class="s3"><td>4</td><td class="jp big">拒否</td><td class="jp">きょひ</td><td class="st">★★★</td><td>cự tuyệt, bác bỏ</td><td>Từ chối dứt khoát (yêu cầu, lời mời, quyền). Mạnh hơn 断る. 拒否権 = quyền phủ quyết.<div class="ex">彼は取材を拒否した。<br><i>Anh ấy từ chối trả lời phỏng vấn.</i></div></td></tr>
+<tr class="s3"><td>5</td><td class="jp big">処置</td><td class="jp">しょち</td><td class="st">★★★</td><td><span class="strike">xử trí, đối xử</span><br><b>xử lý, xử trí; sơ cứu/điều trị</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Xử lý một tình huống/vết thương cụ thể. 応急処置 = sơ cứu. Khác 措置 (biện pháp chính sách).<div class="ex">けがをした選手に応急処置をした。<br><i>Đã sơ cứu cho cầu thủ bị thương.</i></div></td></tr>
+<tr class="s3"><td>6</td><td class="jp big">阻止</td><td class="jp">そし</td><td class="st">★★★</td><td><span class="strike">cản trở, chướng ngại</span><br><b>ngăn chặn, ngăn cản</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Chặn không cho việc gì xảy ra/tiến triển: 侵入を阻止する. Là động từ hành động, không phải &quot;chướng ngại vật&quot;.<div class="ex">警察は犯人の逃走を阻止した。<br><i>Cảnh sát đã ngăn chặn hung thủ bỏ trốn.</i></div></td></tr>
+<tr class="s3"><td>7</td><td class="jp big">破棄</td><td class="jp">はき</td><td class="st">★★★</td><td>hủy hoại, hủy bỏ</td><td>Hủy bỏ giấy tờ, hợp đồng, dữ liệu: 契約を破棄する, 書類を破棄する.<div class="ex">古い個人情報の書類は破棄してください。<br><i>Hãy hủy các giấy tờ chứa thông tin cá nhân cũ.</i></div></td></tr>
+<tr class="s3"><td>8</td><td class="jp big">保護</td><td class="jp">ほご</td><td class="st">★★★</td><td>bảo hộ</td><td>Che chở, bảo vệ đối tượng yếu: 自然保護, 個人情報保護, 迷子を保護する.<div class="ex">野生動物を保護する活動に参加した。<br><i>Tôi tham gia hoạt động bảo vệ động vật hoang dã.</i></div></td></tr>
+<tr class="s3"><td>9</td><td class="jp big">保守</td><td class="jp">ほしゅ</td><td class="st">★★★</td><td>giữ gìn, duy trì, bảo thủ</td><td>2 nghĩa: (1) bảo trì máy móc, hệ thống (保守点検); (2) bảo thủ (保守的 ⇔ 革新的).<div class="ex">このシステムの保守は外部の会社に任せている。<br><i>Việc bảo trì hệ thống này giao cho công ty bên ngoài.</i></div></td></tr>
+<tr class="s2"><td>10</td><td class="jp big">加味</td><td class="jp">かみ</td><td class="st">★★</td><td><span class="strike">nêm thêm, thêm vào</span><br><b>tính thêm vào, cân nhắc thêm</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Ngoài nghĩa nêm gia vị, N1 hay dùng nghĩa &quot;xét thêm yếu tố&quot;: 経験を加味して評価する.<div class="ex">面接の結果を加味して合否を決める。<br><i>Quyết định đỗ/trượt có xét thêm kết quả phỏng vấn.</i></div></td></tr>
+<tr class="s2"><td>11</td><td class="jp big">寄与</td><td class="jp">きよ</td><td class="st">★★</td><td>đóng góp</td><td>Đóng góp vào sự phát triển (văn viết): 社会に寄与する. Gần 貢献.<div class="ex">この研究は医学の発展に寄与した。<br><i>Nghiên cứu này đã đóng góp cho sự phát triển y học.</i></div></td></tr>
+<tr class="s2"><td>12</td><td class="jp big">指揮</td><td class="jp">しき</td><td class="st">★★</td><td>chỉ huy</td><td>Chỉ huy đội, dàn nhạc: 指揮を執る (nắm quyền chỉ huy), 指揮者 = nhạc trưởng.<div class="ex">災害現場で消防隊の指揮を執る。<br><i>Chỉ huy đội cứu hỏa tại hiện trường thảm họa.</i></div></td></tr>
+<tr class="s2"><td>13</td><td class="jp big">支持</td><td class="jp">しじ</td><td class="st">★★</td><td><span class="strike">nâng đỡ, duy trì</span><br><b>ủng hộ</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>N1 chủ yếu dùng nghĩa ủng hộ ý kiến, chính sách: 支持率 = tỷ lệ ủng hộ.<div class="ex">若者の多くがその政策を支持している。<br><i>Nhiều người trẻ ủng hộ chính sách đó.</i></div></td></tr>
+<tr class="s2"><td>14</td><td class="jp big">自首</td><td class="jp">じしゅ</td><td class="st">★★</td><td>tự thú</td><td>Phạm nhân tự đến trình diện cảnh sát trước khi bị bắt.<div class="ex">犯人は翌日警察に自首した。<br><i>Hung thủ đã ra đầu thú vào hôm sau.</i></div></td></tr>
+<tr class="s2"><td>15</td><td class="jp big">所持</td><td class="jp">しょじ</td><td class="st">★★</td><td><span class="strike">sở hữu, tài sản</span><br><b>mang theo trong người, sở hữu</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Mang theo người (thường văn bản hành chính/pháp luật): 所持品, 麻薬所持.<div class="ex">パスポートを常に所持してください。<br><i>Hãy luôn mang theo hộ chiếu.</i></div></td></tr>
+<tr class="s2"><td>16</td><td class="jp big">補助</td><td class="jp">ほじょ</td><td class="st">★★</td><td>bổ trợ, trợ cấp</td><td>Hỗ trợ thêm phần thiếu: 補助金 = tiền trợ cấp, 補助的な役割.<div class="ex">市から家賃の補助が出る。<br><i>Thành phố có trợ cấp tiền nhà.</i></div></td></tr>
+<tr class="s2"><td>17</td><td class="jp big">麻痺</td><td class="jp">まひ</td><td class="st">★★</td><td>tê liệt</td><td>Tê liệt cơ thể; nghĩa bóng: giao thông/chức năng bị tê liệt (交通が麻痺する).<div class="ex">大雪で都市の交通が麻痺した。<br><i>Tuyết lớn làm giao thông thành phố tê liệt.</i></div></td></tr>
+<tr class="s1"><td>18</td><td class="jp big">餓死</td><td class="jp">がし</td><td class="st">★</td><td>chết đói</td><td>Chết vì đói. 飢餓 = nạn đói.</td></tr>
+<tr class="s1"><td>19</td><td class="jp big">帰化</td><td class="jp">きか</td><td class="st">★</td><td>nhập quốc tịch, du nhập</td><td>Nhập quốc tịch nước khác; sinh vật ngoại lai định cư (帰化植物).</td></tr>
+<tr class="s1"><td>20</td><td class="jp big">危惧</td><td class="jp">きぐ</td><td class="st">★</td><td><span class="strike">sợ sệt</span><br><b>lo ngại, e ngại</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Lo ngại điều xấu xảy ra (văn viết): 絶滅危惧種 = loài có nguy cơ tuyệt chủng.</td></tr>
+<tr class="s1"><td>21</td><td class="jp big">起訴</td><td class="jp">きそ</td><td class="st">★</td><td>khởi tố</td><td>Viện kiểm sát đưa vụ án ra tòa. 不起訴 = không khởi tố.</td></tr>
+<tr class="s1"><td>22</td><td class="jp big">忌避</td><td class="jp">きひ</td><td class="st">★</td><td>né tránh, thoái thác</td><td>Né tránh vì ghét/ngại (văn viết): 兵役を忌避する.</td></tr>
+<tr class="s1"><td>23</td><td class="jp big">挙手</td><td class="jp">きょしゅ</td><td class="st">★</td><td>giơ tay</td><td>Giơ tay phát biểu/biểu quyết: 挙手で決める.</td></tr>
+<tr class="s1"><td>24</td><td class="jp big">駆使</td><td class="jp">くし</td><td class="st">★</td><td><span class="strike">tận dụng</span><br><b>sử dụng thành thạo, vận dụng tối đa</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Dùng thành thạo công cụ/kỹ năng: 最新技術を駆使する.</td></tr>
+<tr class="s1"><td>25</td><td class="jp big">駆除</td><td class="jp">くじょ</td><td class="st">★</td><td><span class="strike">loại bỏ</span><br><b>diệt trừ (sâu bọ, chuột...)</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Diệt côn trùng, động vật gây hại: 害虫を駆除する.</td></tr>
+<tr class="s1"><td>26</td><td class="jp big">固辞</td><td class="jp">こじ</td><td class="st">★</td><td><span class="strike">từ chối</span><br><b>từ chối kiên quyết</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Một mực từ chối (thường là lời mời, chức vụ) dù được mời nhiều lần.</td></tr>
+<tr class="s1"><td>27</td><td class="jp big">誇示</td><td class="jp">こじ</td><td class="st">★</td><td>phô trương</td><td>Khoe khoang, phô trương sức mạnh/tài năng: 力を誇示する.</td></tr>
+<tr class="s1"><td>28</td><td class="jp big">示唆</td><td class="jp">しさ</td><td class="st">★</td><td><span class="strike">khơi gợi</span><br><b>gợi ý, ám chỉ</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Gợi ý gián tiếp: 〜を示唆する. Hay gặp trong bài đọc N1.</td></tr>
+<tr class="s1"><td>29</td><td class="jp big">自負</td><td class="jp">じふ</td><td class="st">★</td><td><span class="strike">tự phụ, kiêu ngạo</span><br><b>tự tin, tự hào về năng lực</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Tự tin có cơ sở vào năng lực của mình, KHÔNG mang nghĩa kiêu ngạo tiêu cực.</td></tr>
+<tr class="s1"><td>30</td><td class="jp big">除去</td><td class="jp">じょきょ</td><td class="st">★</td><td>loại trừ</td><td>Loại bỏ thứ không cần/có hại: 汚れを除去する.</td></tr>
+<tr class="s1"><td>31</td><td class="jp big">図示</td><td class="jp">ずし</td><td class="st">★</td><td><span class="strike">đồ thị, biểu hiện</span><br><b>minh họa bằng hình/sơ đồ</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Thể hiện bằng hình vẽ, biểu đồ.</td></tr>
+<tr class="s1"><td>32</td><td class="jp big">打破</td><td class="jp">だは</td><td class="st">★</td><td>phá vỡ</td><td>Phá vỡ tình trạng xấu: 現状を打破する.</td></tr>
+<tr class="s1"><td>33</td><td class="jp big">治癒</td><td class="jp">ちゆ</td><td class="st">★</td><td><span class="strike">chữa trị</span><br><b>khỏi bệnh, lành hẳn</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Bệnh/vết thương lành hẳn (kết quả), khác 治療 (quá trình điều trị).</td></tr>
+<tr class="s1"><td>34</td><td class="jp big">卑下</td><td class="jp">ひげ</td><td class="st">★</td><td><span class="strike">khiêm tốn, nhún nhường</span><br><b>tự hạ thấp mình</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Tự coi thường bản thân quá mức (sắc thái tiêu cực), khác 謙遜 (khiêm tốn).</td></tr>
+<tr class="s1"><td>35</td><td class="jp big">補佐</td><td class="jp">ほさ</td><td class="st">★</td><td>trợ lý, phụ tá</td><td>Giúp việc cho cấp trên: 課長補佐.</td></tr>
+<tr class="s1"><td>36</td><td class="jp big">拉致</td><td class="jp">らち</td><td class="st">★</td><td>bắt cóc, cuỗm đi</td><td>Bắt cóc người đi (thường mang tính chính trị/tội phạm).</td></tr>
+<tr class="s1"><td>37</td><td class="jp big">濾過</td><td class="jp">ろか</td><td class="st">★</td><td>lọc, thấm qua</td><td>Lọc chất lỏng: 水を濾過する.</td></tr>
+<tr class="s3"><td>38</td><td class="jp big">意義</td><td class="jp">いぎ</td><td class="st">★★★</td><td>ý nghĩa</td><td>Giá trị, tầm quan trọng: 意義のある活動. Đồng âm với 異議 – rất hay ra đề.<div class="ex">この経験は私にとって大きな意義があった。<br><i>Trải nghiệm này có ý nghĩa lớn với tôi.</i></div></td></tr>
+<tr class="s3"><td>39</td><td class="jp big">異議</td><td class="jp">いぎ</td><td class="st">★★★</td><td>phản đối, kháng nghị</td><td>Ý kiến phản đối: 異議を唱える, 異議なし (không phản đối).<div class="ex">その決定に異議を唱える人はいなかった。<br><i>Không ai lên tiếng phản đối quyết định đó.</i></div></td></tr>
+<tr class="s3"><td>40</td><td class="jp big">意地</td><td class="jp">いじ</td><td class="st">★★★</td><td><span class="strike">tâm địa</span><br><b>sự bướng bỉnh, lòng tự trọng; tâm địa</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>意地を張る = cố chấp; 意地悪 = xấu tính; 意地でも = dù thế nào cũng quyết.<div class="ex">彼は意地を張って謝らなかった。<br><i>Anh ta cố chấp, không chịu xin lỗi.</i></div></td></tr>
+<tr class="s3"><td>41</td><td class="jp big">過疎</td><td class="jp">かそ</td><td class="st">★★★</td><td><span class="strike">sự giảm dân số</span><br><b>thưa dân (do dân bỏ đi)</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Dân số giảm quá mức, thường ở nông thôn: 過疎化, 過疎地 ⇔ 過密.<div class="ex">この村は過疎化が進んでいる。<br><i>Ngôi làng này ngày càng thưa dân.</i></div></td></tr>
+<tr class="s3"><td>42</td><td class="jp big">規模</td><td class="jp">きぼ</td><td class="st">★★★</td><td>quy mô</td><td>大規模 / 小規模, 規模を拡大する.<div class="ex">大規模な工事が始まった。<br><i>Công trình quy mô lớn đã bắt đầu.</i></div></td></tr>
+<tr class="s3"><td>43</td><td class="jp big">義務</td><td class="jp">ぎむ</td><td class="st">★★★</td><td>nghĩa vụ</td><td>⇔ 権利. 義務を果たす = làm tròn nghĩa vụ; 義務教育.<div class="ex">国民には納税の義務がある。<br><i>Công dân có nghĩa vụ nộp thuế.</i></div></td></tr>
+<tr class="s3"><td>44</td><td class="jp big">個々</td><td class="jp">ここ</td><td class="st">★★★</td><td>từng cái</td><td>Từng cái/từng người riêng lẻ: 個々の意見を尊重する.<div class="ex">個々の事情を考慮する。<br><i>Xem xét hoàn cảnh của từng người.</i></div></td></tr>
+<tr class="s3"><td>45</td><td class="jp big">誤差</td><td class="jp">ごさ</td><td class="st">★★★</td><td>sai số, chênh lệch</td><td>Chênh lệch nhỏ giữa đo/dự tính và thực tế: 誤差の範囲内.<div class="ex">数センチの誤差がある。<br><i>Có sai số vài cm.</i></div></td></tr>
+<tr class="s3"><td>46</td><td class="jp big">磁気</td><td class="jp">じき</td><td class="st">★★★</td><td>từ tính</td><td>Đồng âm じき với 時期・時機・磁器・次期 → học theo nhóm.<div class="ex">磁気カードを近づけないでください。<br><i>Đừng để gần thẻ từ.</i></div></td></tr>
+<tr class="s3"><td>47</td><td class="jp big">時期</td><td class="jp">じき</td><td class="st">★★★</td><td>thời kì</td><td>Khoảng thời gian/mùa: この時期は忙しい. Khác 時機 (thời cơ đúng lúc).<div class="ex">今は引っ越しに適した時期ではない。<br><i>Bây giờ không phải thời điểm hợp để chuyển nhà.</i></div></td></tr>
+<tr class="s3"><td>48</td><td class="jp big">自己</td><td class="jp">じこ</td><td class="st">★★★</td><td><span class="strike">tự mình</span><br><b>bản thân, tự</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Dùng trong từ ghép: 自己紹介, 自己責任, 自己満足.<div class="ex">失敗は自己責任だと言われた。<br><i>Bị bảo thất bại là trách nhiệm của bản thân.</i></div></td></tr>
+<tr class="s3"><td>49</td><td class="jp big">視野</td><td class="jp">しや</td><td class="st">★★★</td><td>tầm nhìn, tầm hiểu biết</td><td>視野が広い/狭い, 視野に入れる (đưa vào phạm vi cân nhắc).<div class="ex">留学して視野が広がった。<br><i>Du học giúp tầm nhìn tôi rộng hơn.</i></div></td></tr>
+<tr class="s3"><td>50</td><td class="jp big">砂利</td><td class="jp">じゃり</td><td class="st">★★★</td><td>sỏi</td><td>Sỏi đá vụn rải đường: 砂利道.<div class="ex">砂利道を歩くと音がする。<br><i>Đi trên đường sỏi thì phát ra tiếng.</i></div></td></tr>
+<tr class="s3"><td>51</td><td class="jp big">趣旨</td><td class="jp">しゅし</td><td class="st">★★★</td><td><span class="strike">ý định, ý chính</span><br><b>mục đích, ý chính (của văn bản, hoạt động)</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>この会の趣旨 = mục đích của buổi này. Đồng âm 主旨.<div class="ex">会の趣旨を説明します。<br><i>Tôi xin giải thích mục đích của buổi họp.</i></div></td></tr>
+<tr class="s3"><td>52</td><td class="jp big">種々</td><td class="jp">しゅじゅ</td><td class="st">★★★</td><td>đa dạng, nhiều loại</td><td>Văn viết của 色々: 種々の問題.<div class="ex">種々の対策を検討した。<br><i>Đã xem xét nhiều loại biện pháp.</i></div></td></tr>
+<tr class="s3"><td>53</td><td class="jp big">措置</td><td class="jp">そち</td><td class="st">★★★</td><td>biện pháp</td><td>Biện pháp xử lý chính thức (nhà nước, công ty): 措置を講じる/取る. Khác 処置.<div class="ex">政府は緊急措置を講じた。<br><i>Chính phủ đã đưa ra biện pháp khẩn cấp.</i></div></td></tr>
+<tr class="s3"><td>54</td><td class="jp big">墓地</td><td class="jp">ぼち</td><td class="st">★★★</td><td>nghĩa trang, nơi chôn cất</td><td>Nơi có nhiều mộ.<div class="ex">お盆に墓地へお参りに行く。<br><i>Dịp Obon đi viếng nghĩa trang.</i></div></td></tr>
+<tr class="s3"><td>55</td><td class="jp big">余地</td><td class="jp">よち</td><td class="st">★★★</td><td><span class="strike">đất trống</span><br><b>chỗ trống; dư địa, khả năng còn có thể</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>N1 chủ yếu dùng nghĩa bóng: 疑う余地がない (không còn chỗ để nghi ngờ), 改善の余地がある.<div class="ex">この計画には改善の余地がある。<br><i>Kế hoạch này vẫn còn chỗ để cải thiện.</i></div></td></tr>
+<tr class="s2"><td>56</td><td class="jp big">危機</td><td class="jp">きき</td><td class="st">★★</td><td>khủng hoảng</td><td>Tình thế nguy hiểm: 危機感, 経営危機.<div class="ex">会社は経営危機に陥った。<br><i>Công ty rơi vào khủng hoảng kinh doanh.</i></div></td></tr>
+<tr class="s2"><td>57</td><td class="jp big">義理</td><td class="jp">ぎり</td><td class="st">★★</td><td>tình nghĩa</td><td>Bổn phận xã giao/ân tình; 義理の母 = mẹ chồng/vợ.<div class="ex">義理で飲み会に参加した。<br><i>Đi nhậu vì nể tình.</i></div></td></tr>
+<tr class="s2"><td>58</td><td class="jp big">下痢</td><td class="jp">げり</td><td class="st">★★</td><td>tiêu chảy</td><td></td></tr>
+<tr class="s2"><td>59</td><td class="jp big">語彙</td><td class="jp">ごい</td><td class="st">★★</td><td>từ vựng</td><td>Vốn từ: 語彙力.</td></tr>
+<tr class="s2"><td>60</td><td class="jp big">語句</td><td class="jp">ごく</td><td class="st">★★</td><td>cụm từ ngữ</td><td>Từ và cụm từ.</td></tr>
+<tr class="s2"><td>61</td><td class="jp big">孤児</td><td class="jp">こじ</td><td class="st">★★</td><td>trẻ mồ côi, cô nhi</td><td>Đồng âm こじ với 固辞・誇示.</td></tr>
+<tr class="s2"><td>62</td><td class="jp big">詐欺</td><td class="jp">さぎ</td><td class="st">★★</td><td>lừa đảo</td><td>詐欺にあう = bị lừa; 振り込め詐欺.</td></tr>
+<tr class="s2"><td>63</td><td class="jp big">歯科</td><td class="jp">しか</td><td class="st">★★</td><td>nha khoa</td><td></td></tr>
+<tr class="s2"><td>64</td><td class="jp big">自我</td><td class="jp">じが</td><td class="st">★★</td><td><span class="strike">tự mình</span><br><b>cái tôi, bản ngã</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Ý thức về bản thân: 自我が芽生える.</td></tr>
+<tr class="s2"><td>65</td><td class="jp big">磁器</td><td class="jp">じき</td><td class="st">★★</td><td>đồ gốm sứ</td><td>Đồ sứ (khác 陶器 – đồ gốm).</td></tr>
+<tr class="s2"><td>66</td><td class="jp big">時差</td><td class="jp">じさ</td><td class="st">★★</td><td>chênh lệch giờ</td><td>時差ぼけ = lệch múi giờ (jet lag).</td></tr>
+<tr class="s2"><td>67</td><td class="jp big">自主</td><td class="jp">じしゅ</td><td class="st">★★</td><td>tự chủ</td><td>自主的に = tự giác.</td></tr>
+<tr class="s2"><td>68</td><td class="jp big">守備</td><td class="jp">しゅび</td><td class="st">★★</td><td><span class="strike">bảo vệ, trấn thủ</span><br><b>phòng thủ</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Phòng ngự (thể thao, quân sự) ⇔ 攻撃.</td></tr>
+<tr class="s2"><td>69</td><td class="jp big">助詞</td><td class="jp">じょし</td><td class="st">★★</td><td>trợ từ</td><td></td></tr>
+<tr class="s2"><td>70</td><td class="jp big">庶務</td><td class="jp">しょむ</td><td class="st">★★</td><td><span class="strike">tổng vụ</span><br><b>công việc hành chính chung</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>庶務課 = phòng hành chính tổng hợp.</td></tr>
+<tr class="s2"><td>71</td><td class="jp big">世辞</td><td class="jp">せじ</td><td class="st">★★</td><td><span class="strike">nịnh, tâng bốc</span><br><b>lời khen xã giao</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>Thường dùng お世辞: お世辞を言う.</td></tr>
+<tr class="s2"><td>72</td><td class="jp big">著書</td><td class="jp">ちょしょ</td><td class="st">★★</td><td>tác phẩm sách</td><td>Sách do chính người đó viết.</td></tr>
+<tr class="s2"><td>73</td><td class="jp big">徒歩</td><td class="jp">とほ</td><td class="st">★★</td><td>đi bộ</td><td>駅から徒歩5分.</td></tr>
+<tr class="s2"><td>74</td><td class="jp big">秘書</td><td class="jp">ひしょ</td><td class="st">★★</td><td>thư kí</td><td></td></tr>
+<tr class="s2"><td>75</td><td class="jp big">不意</td><td class="jp">ふい</td><td class="st">★★</td><td>bất chợt, không ngờ tới</td><td>不意に = đột nhiên; 不意を突く = đánh bất ngờ.</td></tr>
+<tr class="s2"><td>76</td><td class="jp big">部下</td><td class="jp">ぶか</td><td class="st">★★</td><td>cấp dưới</td><td>⇔ 上司.</td></tr>
+<tr class="s2"><td>77</td><td class="jp big">捕虜</td><td class="jp">ほりょ</td><td class="st">★★</td><td>tù binh</td><td></td></tr>
+<tr class="s2"><td>78</td><td class="jp big">未知</td><td class="jp">みち</td><td class="st">★★</td><td>chưa biết</td><td>⇔ 既知. 未知の世界.</td></tr>
+<tr class="s2"><td>79</td><td class="jp big">余暇</td><td class="jp">よか</td><td class="st">★★</td><td><span class="strike">rảnh rỗi</span><br><b>thời gian rảnh</b> <span class="warn">⚠ sách dịch chưa chuẩn</span></td><td>余暇を楽しむ.</td></tr>
+<tr class="s2"><td>80</td><td class="jp big">利子</td><td class="jp">りし</td><td class="st">★★</td><td>lãi tức, tiền lời</td><td>Tiền lãi (vay/gửi).</td></tr></table>
+<h3>B. Từ ★ – đọc nhận mặt</h3>
+<table><tr><th>#</th><th>Từ</th><th>Cách đọc</th><th>Nghĩa</th></tr><tr><td>81</td><td class="jp big">意気</td><td class="jp">いき</td><td>khí thế, tinh thần</td></tr>
+<tr><td>82</td><td class="jp big">囲碁</td><td class="jp">いご</td><td>cờ vây</td></tr>
+<tr><td>83</td><td class="jp big">遺書</td><td class="jp">いしょ</td><td>di thư, di chúc</td></tr>
+<tr><td>84</td><td class="jp big">歌詞</td><td class="jp">かし</td><td>lời bài hát</td></tr>
+<tr><td>85</td><td class="jp big">過度</td><td class="jp">かど</td><td>quá mức</td></tr>
+<tr><td>86</td><td class="jp big">可否</td><td class="jp">かひ</td><td>tán thành hay không; được hay không <span class=warn>⚠</span> sách dịch ghi &quot;đúng và sai&quot;</td></tr>
+<tr><td>87</td><td class="jp big">飢餓</td><td class="jp">きが</td><td>nạn đói, đói khát</td></tr>
+<tr><td>88</td><td class="jp big">機器</td><td class="jp">きき</td><td>thiết bị, máy móc</td></tr>
+<tr><td>89</td><td class="jp big">季語</td><td class="jp">きご</td><td>từ chỉ mùa (trong thơ haiku)</td></tr>
+<tr><td>90</td><td class="jp big">機種</td><td class="jp">きしゅ</td><td>loại máy, mẫu máy</td></tr>
+<tr><td>91</td><td class="jp big">旗手</td><td class="jp">きしゅ</td><td>người cầm cờ; người tiên phong</td></tr>
+<tr><td>92</td><td class="jp big">既知</td><td class="jp">きち</td><td>đã biết</td></tr>
+<tr><td>93</td><td class="jp big">虚偽</td><td class="jp">きょぎ</td><td>giả dối, sai sự thật</td></tr>
+<tr><td>94</td><td class="jp big">虚無</td><td class="jp">きょむ</td><td>hư vô</td></tr>
+<tr><td>95</td><td class="jp big">呼気</td><td class="jp">こき</td><td>hơi thở ra</td></tr>
+<tr><td>96</td><td class="jp big">誤字</td><td class="jp">ごじ</td><td>chữ sai, lỗi chính tả</td></tr>
+<tr><td>97</td><td class="jp big">語尾</td><td class="jp">ごび</td><td>đuôi từ, cuối câu</td></tr>
+<tr><td>98</td><td class="jp big">差異</td><td class="jp">さい</td><td>sự khác biệt</td></tr>
+<tr><td>99</td><td class="jp big">時価</td><td class="jp">じか</td><td>giá thị trường hiện tại</td></tr>
+<tr><td>100</td><td class="jp big">時下</td><td class="jp">じか</td><td>dạo này (dùng mở đầu thư)</td></tr>
+<tr><td>101</td><td class="jp big">時機</td><td class="jp">じき</td><td>thời cơ</td></tr>
+<tr><td>102</td><td class="jp big">次期</td><td class="jp">じき</td><td>kỳ tới, nhiệm kỳ sau</td></tr>
+<tr><td>103</td><td class="jp big">私語</td><td class="jp">しご</td><td>nói chuyện riêng</td></tr>
+<tr><td>104</td><td class="jp big">死語</td><td class="jp">しご</td><td>từ chết, từ không còn dùng</td></tr>
+<tr><td>105</td><td class="jp big">事後</td><td class="jp">じご</td><td>sau khi việc xảy ra</td></tr>
+<tr><td>106</td><td class="jp big">私費</td><td class="jp">しひ</td><td>tự trả tiền (cá nhân)</td></tr>
+<tr><td>107</td><td class="jp big">自費</td><td class="jp">じひ</td><td>tự chi phí</td></tr>
+<tr><td>108</td><td class="jp big">首位</td><td class="jp">しゅい</td><td>vị trí đứng đầu</td></tr>
+<tr><td>109</td><td class="jp big">主旨</td><td class="jp">しゅし</td><td>ý chính</td></tr>
+<tr><td>110</td><td class="jp big">種子</td><td class="jp">しゅし</td><td>hạt giống</td></tr>
+<tr><td>111</td><td class="jp big">手話</td><td class="jp">しゅわ</td><td>ngôn ngữ ký hiệu</td></tr>
+<tr><td>112</td><td class="jp big">書記</td><td class="jp">しょき</td><td>thư ký (ghi biên bản)</td></tr>
+<tr><td>113</td><td class="jp big">齟齬</td><td class="jp">そご</td><td>mâu thuẫn, vênh nhau</td></tr>
+<tr><td>114</td><td class="jp big">地価</td><td class="jp">ちか</td><td>giá đất</td></tr>
+<tr><td>115</td><td class="jp big">致死</td><td class="jp">ちし</td><td>gây chết người</td></tr>
+<tr><td>116</td><td class="jp big">覇者</td><td class="jp">はしゃ</td><td>nhà vô địch, bá chủ</td></tr>
+<tr><td>117</td><td class="jp big">馬車</td><td class="jp">ばしゃ</td><td>xe ngựa</td></tr>
+<tr><td>118</td><td class="jp big">避暑</td><td class="jp">ひしょ</td><td>đi nghỉ tránh nóng</td></tr>
+<tr><td>119</td><td class="jp big">比喩</td><td class="jp">ひゆ</td><td>ẩn dụ, so sánh</td></tr>
+<tr><td>120</td><td class="jp big">部署</td><td class="jp">ぶしょ</td><td>bộ phận, phòng ban <span class=warn>⚠</span> sách dịch ghi &quot;cương vị&quot;</td></tr>
+<tr><td>121</td><td class="jp big">不和</td><td class="jp">ふわ</td><td>bất hòa</td></tr>
+<tr><td>122</td><td class="jp big">簿記</td><td class="jp">ぼき</td><td>kế toán sổ sách</td></tr>
+<tr><td>123</td><td class="jp big">母語</td><td class="jp">ぼご</td><td>tiếng mẹ đẻ</td></tr>
+<tr><td>124</td><td class="jp big">無期</td><td class="jp">むき</td><td>vô thời hạn</td></tr>
+<tr><td>125</td><td class="jp big">路地</td><td class="jp">ろじ</td><td>ngõ hẻm</td></tr>
+<tr><td>126</td><td class="jp big">和語</td><td class="jp">わご</td><td>từ thuần Nhật</td></tr></table>
+</details>
+</section>
+
+<section id="tv-lt"><span class="tag t-lt2">LUYỆN TẬP</span><h2>1b. Tettei 練習問題 第1回 <small>(theo sách luyện tập, đáp án sách tr.242)</small></h2>
+<p class="jp"><b>問題1</b>　＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。</p>
+<div id="s1"><div class="bar"><button onclick="check('#s1')">Chấm bài</button><button class="sec" onclick="toggleAll('#s1',true)">Mở tất cả đáp án</button><button class="sec" onclick="reset('#s1')">Làm lại</button><span class="score"></span></div><div class="q" data-ans="1" data-name="t1">
+<div class="qt"><b>1.</b> <span class="jp">彼には<u>補助</u>が必要だ。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t1" value="1"> 1. <span class="jp">ほじょ</span></label><label class="opt"><input type="radio" name="t1" value="2"> 2. <span class="jp">ほうじょ</span></label><label class="opt"><input type="radio" name="t1" value="3"> 3. <span class="jp">ぼじょ</span></label><label class="opt"><input type="radio" name="t1" value="4"> 4. <span class="jp">ぼうじょ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 1. <span class="jp">ほじょ</span></b><br>補助＝ほじょ (trợ giúp). 補 đọc &quot;ho&quot; ngắn, 助 đọc &quot;jo&quot; ngắn – không có trường âm.</p></details>
+</div>
+<div class="q" data-ans="1" data-name="t2">
+<div class="qt"><b>2.</b> <span class="jp">あの政治家は金銭感覚が<u>麻痺</u>している。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t2" value="1"> 1. <span class="jp">まひ</span></label><label class="opt"><input type="radio" name="t2" value="2"> 2. <span class="jp">まふ</span></label><label class="opt"><input type="radio" name="t2" value="3"> 3. <span class="jp">まび</span></label><label class="opt"><input type="radio" name="t2" value="4"> 4. <span class="jp">まぶ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 1. <span class="jp">まひ</span></b><br>麻痺＝まひ (tê liệt). 金銭感覚が麻痺 = mất cảm giác về giá trị đồng tiền.</p></details>
+</div>
+<div class="q" data-ans="3" data-name="t3">
+<div class="qt"><b>3.</b> <span class="jp">社長は経営の悪化を<u>危惧</u>していた。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t3" value="1"> 1. <span class="jp">きく</span></label><label class="opt"><input type="radio" name="t3" value="2"> 2. <span class="jp">きくう</span></label><label class="opt"><input type="radio" name="t3" value="3"> 3. <span class="jp">きぐ</span></label><label class="opt"><input type="radio" name="t3" value="4"> 4. <span class="jp">きぐう</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 3. <span class="jp">きぐ</span></b><br>危惧＝きぐ (lo ngại). 惧 đọc &quot;gu&quot; (âm đục), không có trường âm.</p></details>
+</div>
+<div class="q" data-ans="3" data-name="t4">
+<div class="qt"><b>4.</b> <span class="jp">大物政治家が検察により<u>起訴</u>された。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t4" value="1"> 1. <span class="jp">きしょ</span></label><label class="opt"><input type="radio" name="t4" value="2"> 2. <span class="jp">きしょう</span></label><label class="opt"><input type="radio" name="t4" value="3"> 3. <span class="jp">きそ</span></label><label class="opt"><input type="radio" name="t4" value="4"> 4. <span class="jp">きそう</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 3. <span class="jp">きそ</span></b><br>起訴＝きそ (khởi tố). 訴 = そ (訴える うったえる). Đừng nhầm với 起床 きしょう (thức dậy).</p></details>
+</div>
+<div class="q" data-ans="1" data-name="t5">
+<div class="qt"><b>5.</b> <span class="jp">質問のある方は<u>挙手</u>をお願いします。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t5" value="1"> 1. <span class="jp">きょしゅ</span></label><label class="opt"><input type="radio" name="t5" value="2"> 2. <span class="jp">きょじゅ</span></label><label class="opt"><input type="radio" name="t5" value="3"> 3. <span class="jp">きょうしゅ</span></label><label class="opt"><input type="radio" name="t5" value="4"> 4. <span class="jp">きょうじゅ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 1. <span class="jp">きょしゅ</span></b><br>挙手＝きょしゅ (giơ tay). 挙 đọc きょ (âm ngắn), 手 đọc しゅ (không đục).</p></details>
+</div>
+<div class="q" data-ans="1" data-name="t6">
+<div class="qt"><b>6.</b> <span class="jp">彼は自らの才能を<u>自負</u>している。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t6" value="1"> 1. <span class="jp">じふ</span></label><label class="opt"><input type="radio" name="t6" value="2"> 2. <span class="jp">じふう</span></label><label class="opt"><input type="radio" name="t6" value="3"> 3. <span class="jp">じぶ</span></label><label class="opt"><input type="radio" name="t6" value="4"> 4. <span class="jp">じぶう</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 1. <span class="jp">じふ</span></b><br>自負＝じふ (tự tin vào năng lực). 負 = ふ (負担 ふたん).</p></details>
+</div>
+<div class="q" data-ans="3" data-name="t7">
+<div class="qt"><b>7.</b> <span class="jp">彼の病気は自然に<u>治癒</u>した。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t7" value="1"> 1. <span class="jp">じゆ</span></label><label class="opt"><input type="radio" name="t7" value="2"> 2. <span class="jp">じゆう</span></label><label class="opt"><input type="radio" name="t7" value="3"> 3. <span class="jp">ちゆ</span></label><label class="opt"><input type="radio" name="t7" value="4"> 4. <span class="jp">ちゆう</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 3. <span class="jp">ちゆ</span></b><br>治癒＝ちゆ. 治 có 2 âm じ/ち: 政治 せいじ nhưng 治療 ちりょう, 治癒 ちゆ.</p></details>
+</div>
+<div class="q" data-ans="4" data-name="t8">
+<div class="qt"><b>8.</b> <span class="jp">彼は自らの才能を<u>誇示</u>した。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t8" value="1"> 1. <span class="jp">こし</span></label><label class="opt"><input type="radio" name="t8" value="2"> 2. <span class="jp">こうし</span></label><label class="opt"><input type="radio" name="t8" value="3"> 3. <span class="jp">ごうじ</span></label><label class="opt"><input type="radio" name="t8" value="4"> 4. <span class="jp">こじ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 4. <span class="jp">こじ</span></b><br>誇示＝こじ (phô trương). 示 đọc じ như 指示 しじ, 暗示 あんじ.</p></details>
+</div>
+<div class="q" data-ans="4" data-name="t9">
+<div class="qt"><b>9.</b> <span class="jp">彼は見知らぬ女性に声をかけられ、<u>詐欺</u>にあった。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t9" value="1"> 1. <span class="jp">さくき</span></label><label class="opt"><input type="radio" name="t9" value="2"> 2. <span class="jp">さくぎ</span></label><label class="opt"><input type="radio" name="t9" value="3"> 3. <span class="jp">さき</span></label><label class="opt"><input type="radio" name="t9" value="4"> 4. <span class="jp">さぎ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 4. <span class="jp">さぎ</span></b><br>詐欺＝さぎ (lừa đảo). 欺 đọc ぎ (欺く あざむく = lừa dối).</p></details>
+</div>
+<div class="q" data-ans="2" data-name="t10">
+<div class="qt"><b>10.</b> <span class="jp">教授は自らの<u>著書</u>を図書館に寄贈した。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t10" value="1"> 1. <span class="jp">ちゃしょ</span></label><label class="opt"><input type="radio" name="t10" value="2"> 2. <span class="jp">ちょしょ</span></label><label class="opt"><input type="radio" name="t10" value="3"> 3. <span class="jp">ちゅうしょ</span></label><label class="opt"><input type="radio" name="t10" value="4"> 4. <span class="jp">ちょうしょ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 2. <span class="jp">ちょしょ</span></b><br>著書＝ちょしょ. 著 = ちょ (著者 ちょしゃ, 顕著 けんちょ) – âm ngắn.</p></details>
+</div>
+<div class="q" data-ans="3" data-name="t11">
+<div class="qt"><b>11.</b> <span class="jp">彼の証言は<u>虚偽</u>であった。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t11" value="1"> 1. <span class="jp">きょい</span></label><label class="opt"><input type="radio" name="t11" value="2"> 2. <span class="jp">きょうい</span></label><label class="opt"><input type="radio" name="t11" value="3"> 3. <span class="jp">きょぎ</span></label><label class="opt"><input type="radio" name="t11" value="4"> 4. <span class="jp">きょうぎ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 3. <span class="jp">きょぎ</span></b><br>虚偽＝きょぎ (giả dối). 偽 = ぎ (偽物 にせもの nhưng 偽造 ぎぞう).</p></details>
+</div>
+<div class="q" data-ans="2" data-name="t12">
+<div class="qt"><b>12.</b> <span class="jp">彼の家は、入り組んだ<u>路地</u>の奥にあった。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="t12" value="1"> 1. <span class="jp">ろち</span></label><label class="opt"><input type="radio" name="t12" value="2"> 2. <span class="jp">ろじ</span></label><label class="opt"><input type="radio" name="t12" value="3"> 3. <span class="jp">ろうち</span></label><label class="opt"><input type="radio" name="t12" value="4"> 4. <span class="jp">ろうじ</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 2. <span class="jp">ろじ</span></b><br>路地＝ろじ (ngõ hẻm). 地 ở đây đọc じ (地面 じめん, 地震 じしん).</p></details>
+</div><div class="bar"><button onclick="check('#s1')">Chấm bài</button><button class="sec" onclick="toggleAll('#s1',true)">Mở tất cả đáp án</button><button class="sec" onclick="reset('#s1')">Làm lại</button><span class="score"></span></div></div></section>
+
+<section id="np"><span class="tag t-lt">LÝ THUYẾT</span><h2>2. Ngữ pháp – TRY! N1 Mục 1: 〜を皮切りに <small>(Chương 1 オクトーバーフェスト, tr.17)</small></h2>
+<table>
+<tr><th style="width:150px">Cấu trúc</th><td class="jp">N ／ V(普通形)＋の ＋ <b>を皮切りに（して）</b> ／ <b>を皮切りとして</b></td></tr>
+<tr><th>Ý nghĩa</th><td><b>Lấy A làm điểm khởi đầu, sau đó những việc cùng loại liên tiếp diễn ra</b> – "mở màn bằng…, bắt đầu từ… rồi lần lượt…". Sách TRY: dùng khi muốn nói "bắt đầu với A, rồi điều tương tự cứ lặp lại", nhất là khi sự việc <b>ngày càng sôi nổi, phát triển</b>.</td></tr>
+<tr><th>Sắc thái</th><td>Văn viết, tin tức, thông báo sự kiện. Vế sau thường là chuỗi hoạt động mở rộng: 次々と, 全国〜を回る, 各地で, 増やしていく…</td></tr>
+<tr><th>Lưu ý hay sai</th><td>❶ Không dùng cho việc xảy ra 1 lần duy nhất. ❷ Không dùng cho thay đổi tỷ lệ (→ につれて). ❸ Không dùng khi A chỉ là nguyên cớ dẫn đến 1 kết quả (→ をきっかけに).</td></tr>
+</table>
+<h3>Ví dụ (từ sách)</h3>
+<ol class="jp">
+<li>中村監督の新作映画は、来月初旬にパリで行われる海外ロケ<b>を皮切りに</b>、本格的な撮影に入る。<br><i style="font-family:Arial">Phim mới của đạo diễn Nakamura sẽ mở màn bằng đợt quay ở Paris đầu tháng sau, rồi chính thức vào giai đoạn quay.</i></li>
+<li>今回のコンサートツアーは、名古屋で開催されるの<b>を皮切りにして</b>、全国20都市を回る予定です。<br><i style="font-family:Arial">Tour diễn lần này bắt đầu từ Nagoya rồi đi vòng 20 thành phố trên toàn quốc.</i></li>
+<li>彼は、この小説がベストセラーになったの<b>を皮切りとして</b>、次々と人気シリーズを生み出している。<br><i style="font-family:Arial">Khởi đầu từ cuốn tiểu thuyết bán chạy này, anh ấy liên tiếp cho ra đời các series ăn khách.</i></li>
+</ol>
+<h3>Ví dụ thêm</h3>
+<p class="jp">東京店<b>を皮切りに</b>、大阪、福岡と次々に新店舗がオープンした。<br><i style="font-family:Arial">Mở đầu là cửa hàng Tokyo, sau đó lần lượt các cửa hàng mới ở Osaka, Fukuoka khai trương.</i></p>
+<h3>So sánh dễ nhầm</h3>
+<table><tr><th>Mẫu</th><th>Điểm khác</th><th>Ví dụ</th></tr>
+<tr><td class="jp"><b>を皮切りに</b></td><td>A là cái <b>đầu tiên</b> trong chuỗi sự việc cùng loại</td><td class="jp">大阪公演を皮切りに全国ツアーが始まる</td></tr>
+<tr><td class="jp">をきっかけに</td><td>A là <b>nguyên cớ/động lực</b> dẫn tới 1 thay đổi, B không cùng loại với A</td><td class="jp">留学をきっかけに料理を始めた</td></tr>
+<tr><td class="jp">につれて</td><td>A thay đổi → B thay đổi theo (song song, tỷ lệ)</td><td class="jp">年をとるにつれて体力が落ちる</td></tr>
+<tr><td class="jp">を契機に</td><td>Như をきっかけに nhưng trang trọng hơn</td><td class="jp">震災を契機に防災意識が高まった</td></tr>
+</table></section>
+
+<section id="np-lt"><span class="tag t-lt2">LUYỆN TẬP</span><h2>2b. やってみよう – TRY mục 1 <small>(theo sách, tr.17)</small></h2>
+<p>Chọn cách nói đúng (a hoặc b).</p>
+<div id="s2"><div class="bar"><button onclick="check('#s2')">Chấm bài</button><button class="sec" onclick="toggleAll('#s2',true)">Mở tất cả đáp án</button><button class="sec" onclick="reset('#s2')">Làm lại</button><span class="score"></span></div><div class="q" data-ans="1" data-name="g1">
+<div class="qt"><b>1.</b> <span class="jp">四葉商事は、シンガポールに支店を出したの（a. を皮切りに　b. につれて）、世界各地に支店を増やしていった。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="g1" value="1"> a. <span class="jp">を皮切りに</span></label><label class="opt"><input type="radio" name="g1" value="2"> b. <span class="jp">につれて</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: a. <span class="jp">を皮切りに</span></b><br>Mở chi nhánh Singapore là KHỞI ĐẦU, sau đó liên tiếp mở thêm khắp thế giới → を皮切りに. につれて dùng cho 2 sự thay đổi song song (A thay đổi thì B thay đổi theo).</p></details>
+</div>
+<div class="q" data-ans="2" data-name="g2">
+<div class="qt"><b>2.</b> <span class="jp">子どもの成長（a. を皮切りに　b. につれて）、教育費の負担が家計に重くのしかかる。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="g2" value="1"> a. <span class="jp">を皮切りに</span></label><label class="opt"><input type="radio" name="g2" value="2"> b. <span class="jp">につれて</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: b. <span class="jp">につれて</span></b><br>Con càng lớn thì chi phí giáo dục càng nặng → hai biến đổi tỷ lệ thuận → につれて. 成長 không phải &quot;sự kiện mở màn&quot;.</p></details>
+</div>
+<div class="q" data-ans="2" data-name="g3">
+<div class="qt"><b>3.</b> <span class="jp">車椅子を使用する学生の入学（a. を皮切りに　b. をきっかけに）、校内移動をサポートする学生ボランティアが組織された。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="g3" value="1"> a. <span class="jp">を皮切りに</span></label><label class="opt"><input type="radio" name="g3" value="2"> b. <span class="jp">をきっかけに</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: b. <span class="jp">をきっかけに</span></b><br>Việc sinh viên xe lăn nhập học là NGUYÊN CỚ dẫn tới thành lập nhóm tình nguyện (1 kết quả) → をきっかけに. を皮切りに cần chuỗi sự việc cùng loại tiếp nối.</p></details>
+</div>
+<div class="q" data-ans="1" data-name="g4">
+<div class="qt"><b>4.</b> <span class="jp">青森ねぶた祭り（a. を皮切りに　b. をきっかけに）東北四大祭りが今年も行われる。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="g4" value="1"> a. <span class="jp">を皮切りに</span></label><label class="opt"><input type="radio" name="g4" value="2"> b. <span class="jp">をきっかけに</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: a. <span class="jp">を皮切りに</span></b><br>Lễ hội Nebuta mở màn, sau đó lần lượt các lễ hội khác diễn ra → chuỗi sự kiện cùng loại → を皮切りに.</p></details>
+</div><div class="bar"><button onclick="check('#s2')">Chấm bài</button><button class="sec" onclick="toggleAll('#s2',true)">Mở tất cả đáp án</button><button class="sec" onclick="reset('#s2')">Làm lại</button><span class="score"></span></div></div></section>
+
+<section id="bs"><span class="tag t-lt2">LUYỆN TẬP</span><h2>3. Bài bổ sung – 文脈規定 <small>(câu bổ sung, không có trong sách)</small></h2>
+<p class="jp"><b>問題2</b>　（　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。</p>
+<div id="s3"><div class="bar"><button onclick="check('#s3')">Chấm bài</button><button class="sec" onclick="toggleAll('#s3',true)">Mở tất cả đáp án</button><button class="sec" onclick="reset('#s3')">Làm lại</button><span class="score"></span></div><div class="q" data-ans="2" data-name="e1">
+<div class="qt"><b>1.</b> <span class="jp">この問題については、議論の（　）がない。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="e1" value="1"> 1. <span class="jp">意義</span></label><label class="opt"><input type="radio" name="e1" value="2"> 2. <span class="jp">余地</span></label><label class="opt"><input type="radio" name="e1" value="3"> 3. <span class="jp">規模</span></label><label class="opt"><input type="radio" name="e1" value="4"> 4. <span class="jp">措置</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 2. <span class="jp">余地</span></b><br>〜の余地がない = không còn chỗ để ~. 議論の余地がない = không cần bàn cãi thêm.</p></details>
+</div>
+<div class="q" data-ans="2" data-name="e2">
+<div class="qt"><b>2.</b> <span class="jp">会議で部長の提案に（　）を唱える人はいなかった。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="e2" value="1"> 1. <span class="jp">意義</span></label><label class="opt"><input type="radio" name="e2" value="2"> 2. <span class="jp">異議</span></label><label class="opt"><input type="radio" name="e2" value="3"> 3. <span class="jp">意地</span></label><label class="opt"><input type="radio" name="e2" value="4"> 4. <span class="jp">意図</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 2. <span class="jp">異議</span></b><br>異議を唱える = lên tiếng phản đối. 意義 (ý nghĩa) đồng âm いぎ nhưng không đi với 唱える.</p></details>
+</div>
+<div class="q" data-ans="2" data-name="e3">
+<div class="qt"><b>3.</b> <span class="jp">事故を受けて、政府は再発防止の（　）を講じた。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="e3" value="1"> 1. <span class="jp">処置</span></label><label class="opt"><input type="radio" name="e3" value="2"> 2. <span class="jp">措置</span></label><label class="opt"><input type="radio" name="e3" value="3"> 3. <span class="jp">保守</span></label><label class="opt"><input type="radio" name="e3" value="4"> 4. <span class="jp">補助</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 2. <span class="jp">措置</span></b><br>措置を講じる = đưa ra biện pháp (chính sách). 処置 dùng cho xử lý cụ thể/sơ cứu, không đi với 講じる.</p></details>
+</div>
+<div class="q" data-ans="2" data-name="e4">
+<div class="qt"><b>4.</b> <span class="jp">チャンスが来たら、（　）を逃さずに行動すべきだ。</span></div>
+<div class="opts"><label class="opt"><input type="radio" name="e4" value="1"> 1. <span class="jp">時期</span></label><label class="opt"><input type="radio" name="e4" value="2"> 2. <span class="jp">時機</span></label><label class="opt"><input type="radio" name="e4" value="3"> 3. <span class="jp">次期</span></label><label class="opt"><input type="radio" name="e4" value="4"> 4. <span class="jp">磁気</span></label></div>
+<div class="fb"></div>
+<details class="sol"><summary>Đáp án &amp; giải thích</summary><p><b>Đáp án: 2. <span class="jp">時機</span></b><br>時機 = thời cơ (thời điểm thích hợp). 時機を逃す = bỏ lỡ thời cơ. 時期 chỉ khoảng thời gian/mùa.</p></details>
+</div><div class="bar"><button onclick="check('#s3')">Chấm bài</button><button class="sec" onclick="toggleAll('#s3',true)">Mở tất cả đáp án</button><button class="sec" onclick="reset('#s3')">Làm lại</button><span class="score"></span></div></div></section>
+
+<section id="key"><h2>Bảng đáp án tổng hợp &amp; giải thích</h2>
+<p class="meta">Xem sau khi đã làm xong. Đáp án phần 1b đã đối chiếu với đáp án khoanh trong sách luyện tập.</p>
+<h3>1b. Tettei 練習問題 第1回</h3><table class="key"><tr><th>Câu</th><th>Đáp án</th><th>Giải thích</th></tr><tr><td>1</td><td><b>1</b> <span class="jp">ほじょ</span></td><td>補助＝ほじょ (trợ giúp). 補 đọc &quot;ho&quot; ngắn, 助 đọc &quot;jo&quot; ngắn – không có trường âm.</td></tr><tr><td>2</td><td><b>1</b> <span class="jp">まひ</span></td><td>麻痺＝まひ (tê liệt). 金銭感覚が麻痺 = mất cảm giác về giá trị đồng tiền.</td></tr><tr><td>3</td><td><b>3</b> <span class="jp">きぐ</span></td><td>危惧＝きぐ (lo ngại). 惧 đọc &quot;gu&quot; (âm đục), không có trường âm.</td></tr><tr><td>4</td><td><b>3</b> <span class="jp">きそ</span></td><td>起訴＝きそ (khởi tố). 訴 = そ (訴える うったえる). Đừng nhầm với 起床 きしょう (thức dậy).</td></tr><tr><td>5</td><td><b>1</b> <span class="jp">きょしゅ</span></td><td>挙手＝きょしゅ (giơ tay). 挙 đọc きょ (âm ngắn), 手 đọc しゅ (không đục).</td></tr><tr><td>6</td><td><b>1</b> <span class="jp">じふ</span></td><td>自負＝じふ (tự tin vào năng lực). 負 = ふ (負担 ふたん).</td></tr><tr><td>7</td><td><b>3</b> <span class="jp">ちゆ</span></td><td>治癒＝ちゆ. 治 có 2 âm じ/ち: 政治 せいじ nhưng 治療 ちりょう, 治癒 ちゆ.</td></tr><tr><td>8</td><td><b>4</b> <span class="jp">こじ</span></td><td>誇示＝こじ (phô trương). 示 đọc じ như 指示 しじ, 暗示 あんじ.</td></tr><tr><td>9</td><td><b>4</b> <span class="jp">さぎ</span></td><td>詐欺＝さぎ (lừa đảo). 欺 đọc ぎ (欺く あざむく = lừa dối).</td></tr><tr><td>10</td><td><b>2</b> <span class="jp">ちょしょ</span></td><td>著書＝ちょしょ. 著 = ちょ (著者 ちょしゃ, 顕著 けんちょ) – âm ngắn.</td></tr><tr><td>11</td><td><b>3</b> <span class="jp">きょぎ</span></td><td>虚偽＝きょぎ (giả dối). 偽 = ぎ (偽物 にせもの nhưng 偽造 ぎぞう).</td></tr><tr><td>12</td><td><b>2</b> <span class="jp">ろじ</span></td><td>路地＝ろじ (ngõ hẻm). 地 ở đây đọc じ (地面 じめん, 地震 じしん).</td></tr></table>
+<h3>2b. やってみよう – TRY mục 1</h3><table class="key"><tr><th>Câu</th><th>Đáp án</th><th>Giải thích</th></tr><tr><td>1</td><td><b>a</b> <span class="jp">を皮切りに</span></td><td>Mở chi nhánh Singapore là KHỞI ĐẦU, sau đó liên tiếp mở thêm khắp thế giới → を皮切りに. につれて dùng cho 2 sự thay đổi song song (A thay đổi thì B thay đổi theo).</td></tr><tr><td>2</td><td><b>b</b> <span class="jp">につれて</span></td><td>Con càng lớn thì chi phí giáo dục càng nặng → hai biến đổi tỷ lệ thuận → につれて. 成長 không phải &quot;sự kiện mở màn&quot;.</td></tr><tr><td>3</td><td><b>b</b> <span class="jp">をきっかけに</span></td><td>Việc sinh viên xe lăn nhập học là NGUYÊN CỚ dẫn tới thành lập nhóm tình nguyện (1 kết quả) → をきっかけに. を皮切りに cần chuỗi sự việc cùng loại tiếp nối.</td></tr><tr><td>4</td><td><b>a</b> <span class="jp">を皮切りに</span></td><td>Lễ hội Nebuta mở màn, sau đó lần lượt các lễ hội khác diễn ra → chuỗi sự kiện cùng loại → を皮切りに.</td></tr></table>
+<h3>3. Bài bổ sung</h3><table class="key"><tr><th>Câu</th><th>Đáp án</th><th>Giải thích</th></tr><tr><td>1</td><td><b>2</b> <span class="jp">余地</span></td><td>〜の余地がない = không còn chỗ để ~. 議論の余地がない = không cần bàn cãi thêm.</td></tr><tr><td>2</td><td><b>2</b> <span class="jp">異議</span></td><td>異議を唱える = lên tiếng phản đối. 意義 (ý nghĩa) đồng âm いぎ nhưng không đi với 唱える.</td></tr><tr><td>3</td><td><b>2</b> <span class="jp">措置</span></td><td>措置を講じる = đưa ra biện pháp (chính sách). 処置 dùng cho xử lý cụ thể/sơ cứu, không đi với 講じる.</td></tr><tr><td>4</td><td><b>2</b> <span class="jp">時機</span></td><td>時機 = thời cơ (thời điểm thích hợp). 時機を逃す = bỏ lỡ thời cơ. 時期 chỉ khoảng thời gian/mùa.</td></tr></table>
+<div class="note" style="margin-top:16px">✅ Xong buổi 1! Ghi các từ làm sai vào Anki/sổ từ sai. Thứ Bảy nhớ tick ô "Xong" của Tuần 1 trong bảng kế hoạch.</div>
+</section>
+</div><script>
+function check(scope){let ok=0,tot=0;document.querySelectorAll(scope+' .q').forEach(q=>{tot++;const s=q.querySelector('input:checked');const fb=q.querySelector('.fb');q.classList.remove('ok','ng');if(!s){fb.textContent='Chưa chọn đáp án';return}if(s.value===q.dataset.ans){ok++;q.classList.add('ok');fb.textContent='✓ Đúng'}else{q.classList.add('ng');fb.textContent='✗ Chưa đúng – mở "Đáp án & giải thích" để xem'}});const el=document.querySelector(scope+' .score');if(el)el.textContent='Kết quả: '+ok+'/'+tot}
+function reset(scope){document.querySelectorAll(scope+' .q').forEach(q=>{q.classList.remove('ok','ng');q.querySelector('.fb').textContent='';q.querySelectorAll('input').forEach(i=>i.checked=false);q.querySelector('details').open=false});const el=document.querySelector(scope+' .score');if(el)el.textContent=''}
+function toggleAll(scope,open){document.querySelectorAll(scope+' details.sol').forEach(d=>d.open=open)}
+/* ===== Flashcard từ vựng: tự dựng thẻ từ bảng từ trong #tv (không cần nhập dữ liệu riêng) ===== */
+(function(){
+const root=document.getElementById('fc');if(!root)return;
+const KEY='fc-known:'+location.pathname.split('/').pop();
+let known={};try{known=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(known))}catch(e){}}
+const all=[];
+document.querySelectorAll('#tv table tr').forEach(tr=>{const td=tr.querySelectorAll('td');if(td.length<4)return;
+ let star=1,read,mean,exp='';
+ if(td.length>=6){star=tr.classList.contains('s3')?3:tr.classList.contains('s2')?2:1;read=td[2].innerHTML;mean=td[4].innerHTML;exp=td[5].innerHTML}
+ else{read=td[2].innerHTML;mean=td[3].innerHTML}
+ all.push({no:td[0].textContent.trim(),word:td[1].innerHTML,star,read,mean,exp})});
+if(!all.length){root.style.display='none';return}
+let filter='all',deck=[],i=0;
+const $=s=>root.querySelector(s),card=$('.fc-card');
+function build(onlyUnknown){deck=all.filter(c=>(filter==='all'||(filter==='23'&&c.star>=2)||(filter==='3'&&c.star===3)||(filter==='1'&&c.star===1))&&(!onlyUnknown||!known[c.no]));i=0;show()}
+function show(){const wasFlip=card.classList.contains('flip');card.classList.remove('flip');
+ if(!deck.length){$('.fc-front').innerHTML='<div class="fc-word" style="font-size:22px">🎉 Không còn thẻ nào trong nhóm này</div>';$('.fc-back').innerHTML='';stat();return}
+ const c=deck[i];card.classList.toggle('known',!!known[c.no]);
+ setTimeout(()=>{$('.fc-front').innerHTML='<span class="fc-no">#'+c.no+'</span><div class="fc-word jp">'+c.word+'</div><div class="fc-st">'+'★'.repeat(c.star)+'</div><span class="fc-hint">Bấm thẻ hoặc phím Space để lật</span>';
+ $('.fc-back').innerHTML='<div class="fc-read jp">'+c.word+' · '+c.read+'</div><div class="fc-mean">'+c.mean+'</div>'+(c.exp?'<div class="fc-exp">'+c.exp+'</div>':'')},wasFlip?230:0);
+ stat()}
+function stat(){const n=all.filter(c=>known[c.no]).length;$('.fc-pos').textContent=deck.length?('Thẻ '+(i+1)+'/'+deck.length):'0/0';
+ $('.fc-cnt').textContent='Đã nhớ: '+n+'/'+all.length;$('.fc-prog div').style.width=(100*n/all.length)+'%'}
+function go(d){if(!deck.length)return;i=(i+d+deck.length)%deck.length;show()}
+function mark(v){if(!deck.length)return;const c=deck[i];if(v)known[c.no]=1;else delete known[c.no];save();go(1)}
+card.addEventListener('click',()=>card.classList.toggle('flip'));
+$('.fc-prev').onclick=()=>go(-1);$('.fc-next').onclick=()=>go(1);
+$('.bk').onclick=()=>mark(true);$('.bn').onclick=()=>mark(false);
+$('.fc-shuf').onclick=()=>{for(let k=deck.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[deck[k],deck[j]]=[deck[j],deck[k]]}i=0;show()};
+$('.fc-unk').onclick=()=>build(true);
+$('.fc-rst').onclick=()=>{if(confirm('Xóa toàn bộ đánh dấu "Đã nhớ"?')){known={};save();build(false)}};
+root.querySelectorAll('.fc-filter button').forEach(b=>b.onclick=()=>{root.querySelectorAll('.fc-filter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');filter=b.dataset.f;build(false)});
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const r=root.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+ if(e.code==='Space'){e.preventDefault();card.classList.toggle('flip')}else if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key==='1')mark(true);else if(e.key==='2')mark(false)});
+build(false)})();
+</script></body></html>
